@@ -11,6 +11,8 @@ besides the output file, so every run produces byte-identical output.
 
 import os
 
+# The joke: the machine isn't washing anything — it's just screaming at
+# 1,400 rpm, and the jeans only happen to be in the way.
 ENTRY = "I don't spin your clothes. I scream at 1,400 rpm, and your jeans just happen to be in the way."
 
 OUTPUT_PATH = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
